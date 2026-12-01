@@ -1,0 +1,34 @@
+CONTROLGASTOS - Jhoel Midwar Coila Mamani (JMCM)
+Universidad Peruana Union - Facultad de Ingenieria y Arquitectura
+
+Aplicacion de escritorio para controlar ingresos y gastos. Funciona sin
+internet: los datos se guardan en la propia computadora.
+
+CONTENIDO
+  JMCM_ControlGastos.py .... codigo fuente completo (Python + Tkinter + SQLite)
+  requirements.txt ......... solo se necesita para crear el .exe (PyInstaller)
+  JMCM_crear_exe.bat ....... crea el ejecutable JMCM_ControlGastos.exe
+  Documentos\1_Codigo_fuente.docx
+  Documentos\2_Manual_de_instalacion.docx
+  Documentos\3_Manual_de_usuario.docx
+
+ORDEN DE EJECUCION (en CMD, dentro de esta carpeta)
+
+  Paso 1. Instalar Python 3.10 o superior (marcar "Add python.exe to PATH").
+
+  Paso 2. Ejecutar ControlGastos (no necesita instalar librerias):
+          py JMCM_ControlGastos.py
+
+  Paso 3. Opcional, crear el ejecutable:
+          doble clic en JMCM_crear_exe.bat
+          Resultado: dist\JMCM_ControlGastos.exe
+
+DATOS
+  Se guardan en: Documentos\ControlGastos\jmcm_gastos.db
+  Copias de seguridad y exportacion a Excel: menu "Exportar y copias".
+
+USO RAPIDO
+  1. "Nuevo movimiento": elegir Gasto o Ingreso, fecha, categoria y monto.
+  2. "Resumen": ingresos, gastos, saldo y grafico del mes.
+  3. "Movimientos": buscar, editar o eliminar.
+  4. "Presupuesto": limite de gasto del mes.
